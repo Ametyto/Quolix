@@ -1,0 +1,36 @@
+<div>
+    <h2>Поиск</h2>
+    <form action="/search" method="post">
+        <input type="text" placeholder="Имя" name="nick" class="recl">
+        <button class="but">Найти!</button>
+    </form>
+</div>
+{% if page_vars.suser is defined %}
+<div class="accup">
+    <div>
+        <img src="/static/pictures/userfiles/ava/{{ page_vars.suser.ava }}" alt="userava" class="userava">
+    </div>
+    <div class="usinfo">
+        <h2>{{ page_vars.suser.login }} ({{ page_vars.suser.id }})</h2>
+        <p>
+            {{ page_vars.suser.desc }}
+        </p>
+    </div>
+</div>
+<div class="accdown">
+    {% for i in range(page_vars['sslots']|length) %}
+    <div class="slot">
+        <div class="sloti">
+            <img src="../static/pictures/base/{{ page_vars['sslots']['slot'+i|string]['dr_base'] }}.png" alt="" height="350px">
+            <img src="../static/pictures/eye/{{ page_vars['sslots']['slot'+i|string]['dr_eye'] }}.png" alt="" height="350px" class="dre">
+            {% if page_vars['sslots']['slot'+i|string]['dr_mut'] != 'None' %}
+            <img src="../static/pictures/base/{{ page_vars['sslots']['slot'+i|string]['dr_mut'] }}.png" alt="" height="350px" class="drv">
+            {% endif %}
+        </div>
+        <div class="slotd">
+            <p>{{ page_vars['sslots']['slot'+i|string]['dr_name'] }}</p>
+        </div>
+    </div>
+    {% endfor %}
+</div>
+{% endif %}

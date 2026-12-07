@@ -32,3 +32,7 @@ function pageMinChange(event, page){
     document.getElementById(page).style.display = 'block';
     event.currentTarget.className += ' active';
 }
+function edit(event, page){
+    var cont, link;
+    cont = document.getElementsByClassName('minst');
+}

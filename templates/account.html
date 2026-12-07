@@ -1,0 +1,34 @@
+        <div class="accup">
+            <div>
+                {% if page_vars.user.ava is defined %}
+                <img src="/static/pictures/userfiles/ava/{{ page_vars.user.ava }}" alt="userava" class="userava">
+                {% endif %}
+            </div>
+            <div class="usinfo">
+                <h2>{{ page_vars.user.login }} ({{ page_vars.user.id }})</h2>
+                <pre>{{ page_vars.user.desc }}</pre>
+            </div>
+            <div>
+                <h3>Редактировать профиль</h3>
+                <button class="but" onclick="pageChange(event, 'st-edition');">Изменить</button>
+            </div>
+        </div>
+        <div class="accdown">
+            {% for i in range(page_vars['slots']|length) %}
+            <div class="slot">
+                <form action="/deleteslot" class="trashbut" method="post">
+                    <button style="position: absolute;" value="{{ i }}" name="deleteslot" class="but"><i class="fa-solid fa-trash"></i></button>
+                </form>
+                <div class="sloti">
+                    <img src="../static/pictures/base/{{ page_vars['slots']['slot'+i|string]['dr_base'] }}.png" alt="" height="350px">
+                    <img src="../static/pictures/eye/{{ page_vars['slots']['slot'+i|string]['dr_eye'] }}.png" alt="" height="350px" class="dre">
+                    {% if page_vars['slots']['slot'+i|string]['dr_mut'] != 'None' %}
+                    <img src="../static/pictures/base/{{ page_vars['slots']['slot'+i|string]['dr_mut'] }}.png" alt="" height="350px" class="drv">
+                    {% endif %}
+                </div>
+                <div class="slotd">
+                    <p>{{ page_vars['slots']['slot'+i|string]['dr_name'] }}</p>
+                </div>
+            </div>
+            {% endfor %}
+        </div>

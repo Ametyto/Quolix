@@ -3,24 +3,35 @@
 }
 body{
     margin: 0;
+    background: url("../static/pictures/bg/sea_1.png") no-repeat center center fixed;
+        -webkit-background-size: cover;
+        -moz-background-size: cover;
+        -o-background-size: cover;
+        background-size: cover;
 }
 a{
     text-decoration: none;
 }
+ul{
+    margin: 0;
+}
 input[type=radio], input[type=checkbox], details{
     cursor: pointer;
+}
+.gl_bg{
+    background-color: rgb(217 241 236 / 90%);
+    color: rgb(41 74 80);
 }
 #first{
     width: 1033px;
     margin-left: auto;
     margin-right: auto;
-}
-{
-    background-color: red;
+    border: solid white 5px;
+    margin-top: 1%;
 }
 .nav{
     height: 71px;
-    background-color: rgb(174, 185, 161);
+    background-color: rgb(2 9 21 / 65%);
     top: 0;
     display: flex;
     align-items: center;
@@ -28,7 +39,7 @@ input[type=radio], input[type=checkbox], details{
     overflow: hidden;
 }
 .navin{
-    color: beige;
+    color: #fdfae6;
     font-size: 35px;
     font-weight: 600;
     font-family: 'Ubuntu', sans-serif;
@@ -38,8 +49,8 @@ input[type=radio], input[type=checkbox], details{
     border: 0;
 }
 .navin:hover{
-    color: rgb(219, 219, 198);
-    transition-duration: 0.15s;
+    color: rgb(117, 149, 130);
+    transition-duration: 0.2s;
 }
 .st{
     display: none;
@@ -49,13 +60,13 @@ input[type=radio], input[type=checkbox], details{
 }
 #main{
     width: 1033px;
-    background-color: rgb(216, 228, 212);
     font-size: 20px;
-    color: rgb(89, 109, 79);
+}
+.gl_nv{
+    background-color: rgb(93 141 152 / 41%);
 }
 .minnav{
     height: 40px;
-    background-color: rgb(198, 211, 186);
     top: 0;
     display: flex;
     align-items: center;
@@ -63,7 +74,7 @@ input[type=radio], input[type=checkbox], details{
     overflow: hidden;
 }
 .minnavin{
-    color: rgb(252, 252, 229);
+    color: #fffdef;
     font-size: 27px;
     font-weight: 600;
     font-family: 'Ubuntu', sans-serif;
@@ -73,14 +84,14 @@ input[type=radio], input[type=checkbox], details{
     border: 0;
 }
 .minnavin:hover{
-    color: rgb(235, 235, 210);
+    color: rgb(95, 112, 127);
     transition-duration: 0.15s;
-}
-h1{
-    color: rgb(67, 85, 59);
 }
 #inf, #imp{
     margin: 0 10%;
+}
+#st-imp{
+    padding-bottom: 5%;
 }
 .main-box{
     display: flex;
@@ -96,7 +107,7 @@ h1{
     margin-top: 0.5%;
     margin-bottom: 0;
     font-size: 15px;
-    color: rgba(89, 109, 79, 0.705);
+    color: rgb(81 92 112);
 }
 #reg, .reg{
     display: flex;
@@ -119,75 +130,103 @@ h1{
     font-size: 25px;
     text-align: center;
     margin: 2%;
-    border: 2px solid rgb(89, 109, 79);
+    border: 2px solid rgb(106 117 138);
+    background-color: white;
 }
 .rec{
-    width: 100px;
+    width: 120px;
     font-size: 20px;
     border: 2px solid;
     margin: 2%;
-    color: rgb(89, 109, 79);
-    cursor: pointer
+    color: rgb(106 117 138);
+    cursor: pointer;
+    background-color: white;
 }
 #account{
-    background-color: rgb(216, 228, 212);
     padding: 5%;
 }
 .accup{
-    color: rgb(89, 109, 79);
     font-size: 20px;
     display: flex;
     justify-content: space-around;
     padding-bottom: 5%;
-    border-bottom: 2px solid rgb(89, 109, 79);
+    border-bottom: 2px solid rgb(41 74 80);
 }
-.accup > div > input{
+.accup > div > form > input{
     font-size: 17px;
-    color: rgb(89, 109, 79);
+    color: rgb(41 74 80);
     border: 2px solid;
 }
-.accup > div > input[type=submit]{
+.accup > div > form > input[type=submit]{
     cursor: pointer;
 }
 h3{
+    margin-top: 0;
     font-size: 30px;
     margin-bottom: 5%;
+    padding-top: 30px;
 }
 .usinfo > h2{
     font-size: 50px;
     margin-bottom: 0;
 }
+.usinfo{
+    word-wrap: break-word;
+    width: 20vw;
+}
+.userava{
+    height: 200px;
+    width: 200px;
+    border-radius: 30px;
+}
 .accdown{
     display: flex;
-    flex-wrap: wrap;
     justify-content: space-around;
 }
 .but{
     font-size: 15px;
-    color: rgb(89, 109, 79);
-    border: 2px solid;
-    background-color: rgb(249, 255, 242);
+    border: 2px solid  rgb(106 117 138);
+    color: rgb(106 117 138);
+    background-color: white;
     cursor: pointer;
+    margin: auto;
+}
+.but:hover{
+    background-color: #cde4e0;
+    transition-duration: 0.2s;
+}
+.trashbut{
+    align-self: end;
+    margin-right: 12%;
+}
+.te_des{
+    white-space: pre-wrap;
+    overflow-wrap: break-word;
 }
 .slot{
     margin: 5% 1%;
     width: 270px;
     height: 420px;
-    border: 2px solid rgb(89, 109, 79);
+    border: 2px solid rgb(81 92 112);
     display: flex;
     flex-direction: column;
     justify-content: space-around;
-    background: linear-gradient(to top, transparent, rgba(158, 180, 151, 0.384));
-    background-color: rgb(238, 250, 233);
+    background: linear-gradient(to top, transparent, rgb(28 83 110 / 15%));
+    background-color: rgb(245 255 253);
+}
+.sloti{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
 }
 .slotd{
     display: flex;
     font-size: 25px;
     align-items: center;
     justify-content: center;
-    color: rgb(89, 109, 79);
+    color: rgb(81 92 112);
     border-top: 2px solid;
-    background: linear-gradient(to top, transparent, rgba(244, 255, 241, 0.24));
+    background: linear-gradient(to top, rgba(0, 0, 0, 0), rgb(243 255 251));
 }
 .slotd > p{
     margin: 10px 0;
@@ -195,23 +234,41 @@ h3{
 }
 #create{
     display: flex;
-    align-items: center;
+    align-items: start;
     justify-content: center;
     flex-wrap: nowrap;
+    height: 889px;
 }
 .choose{
-    background-color: rgb(235, 235, 210);
-    height: 889px;
     width: 410px;
     overflow-y: auto;
+    align-self: stretch;
+    background-color: rgb(151 188 187 / 44%);
 }
-.choose::-webkit-scrollbar {
-    width: 0;
+/* ===== Scrollbar CSS ===== */
+  /* Firefox */
+  .choose {
+    scrollbar-width: auto;
+    scrollbar-color: #c2d7b2 #ffffff;
+  }
+
+  /* Chrome, Edge, and Safari */
+  .choose::-webkit-scrollbar {
+    width: 10px;
+  }
+
+  .choose::-webkit-scrollbar-track {
+    background: #ffffff;
+  }
+
+  .choose::-webkit-scrollbar-thumb {
+    background-color: #c2d7b2;
+    border-radius: 10px;
+    border: 3px solid #ffffff;
   }
 .variant{
     margin: 5%;
     font-size: 25px;
-    color: rgb(110, 122, 95);
 }
 #dragon{
     height: 889px;
@@ -222,7 +279,6 @@ h3{
     justify-content: center;
     margin-bottom: 25px;
     padding-top: 25px;
-    background-color: blanchedalmond;
 }
 .eyes{
     display: flex;
@@ -235,8 +291,13 @@ h3{
     height: 80px;
     margin-right: 10px;
     margin-top: 10px;
-    border: 3px solid rgb(110, 122, 95);
+    border: 3px solid #5a8986;
     border-radius: 35%;
+    background-color: #f9f9f7;
+}
+.eyes-min:hover{
+    background-color: #c7e6e4;
+    transition-duration: 0.5s;
 }
 .eyes-min > input[type="radio"]{
     display: none;
@@ -246,11 +307,16 @@ h3{
     height: 75px;
     cursor: pointer;
 }
-[id^=eye-]:checked{
-    border: 5px solid black;
+[id^=ineye-]:checked{
+    border: 50px solid black;
 }
-.dr{
+.dre{
     position: absolute;
+    z-index: 10;
+}
+.drv{
+    position: absolute;
+    z-index: 5;
 }
 .name{
     display: flex;
@@ -261,4 +327,19 @@ h3{
     width: 489px;
     font-size: 30px;
     text-align: center;
+    background-color: #fffef7;
+}
+.edit{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.fa-solid{
+    border: 0;
+}
+h2{
+    margin-top: 0;
+    padding-top: 41px;
+    font-size: 50px;
 }

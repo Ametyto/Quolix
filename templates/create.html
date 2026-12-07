@@ -1,0 +1,213 @@
+<div class="choose">
+<form action="/createdragon" method="post">
+    <div class="variant">
+        <details open>
+            <summary>Вид</summary>
+                <div>
+                    <input type="radio" name="species" onchange="spChange(this);" value="1" checked>
+                    <span>Лесной</span>
+                </div>
+                <div>
+                    <input type="radio" name="species" onchange="spChange(this);" value="2">
+                    <span>Морской</span>
+                </div>
+                <div>
+                    <input type="radio" name="species" onchange="spChange(this);" value="3">
+                    <span>Тропический</span>
+                </div>
+          </details>
+    </div>
+    <div class="variant" id="basevar">
+        <details open id="bb">
+            <summary>База</summary>
+                    <div>
+                        <input type="checkbox" name="mutation" id="vitiligo" onchange="vitChange('1_0')" value="1_0">
+                        <span>Витилиго</span>
+                    </div>
+                    <div>
+                        <input class="selector" onchange="baseChange('1_1');" type="radio" name="base" value="1_1">
+                        <span>Альбинос</span>
+                    </div>
+                    <details>
+                    <summary>Пустой</summary>
+                        <div>
+                            <input type="radio" name="base" onchange="baseChange('1_2_1');" value="1_2_1" checked>
+                            <span>Черный</span>
+                        </div>
+                        <div>
+                            <input type="radio" name="base" onchange="baseChange('1_2_2');" value="1_2_2">
+                            <span>Серый</span>
+                        </div>
+                        <div>
+                            <input type="radio" name="base" onchange="baseChange('1_2_3');" value="1_2_3">
+                            <span>Зеленый</span>
+                        </div>
+                        <div>
+                            <input type="radio" name="base" onchange="baseChange('1_2_4');" value="1_2_4">
+                            <span>Салатовый</span>
+                        </div>
+                        <div>
+                            <input type="radio" name="base" onchange="baseChange('1_2_5');" value="1_2_5">
+                            <span>Коричневый</span>
+                        </div>
+                        <div>
+                            <input type="radio" name="base" onchange="baseChange('1_2_6');" value="1_2_6">
+                            <span>Коричнево-зеленый</span>
+                        </div>
+                    </details>
+                    <details>
+                    <summary>Дробленый волнистый</summary>
+                        <div>
+                            <input class="selector" data-drbase="1_3_1" type="radio" name="base">
+                            <span>Черный</span>
+                        </div>
+                        <div>
+                            <input type="radio" name="base" onchange="baseChange('1_3_1');" value="1_3_1">
+                            <label>Серый</label>
+                        </div>
+                        <div>
+                            <input type="radio" name="base" onchange="baseChange('1_3_2');" value="1_3_2">
+                            <span>Зеленый</span>
+                        </div>
+                        <div>
+                            <input type="radio" name="base" onchange="baseChange('1_3_3');" value="1_3_3">
+                            <span>Салатовый</span>
+                        </div>
+                        <div>
+                            <input type="radio" name="base" onchange="baseChange('1_3_4');" value="1_3_4">
+                            <span>Коричневый</span>
+                        </div>
+                        <div>
+                            <input type="radio" name="base" onchange="baseChange('1_3_5');" value="1_3_5">
+                            <span>Коричнево-зеленый</span>
+                        </div>
+                    </details>
+                    <details>
+                    <summary>Полосатый</summary>
+                        <div>
+                            <input type="radio" name="base" onchange="baseChange('1_4_1');" value="1_4_1">
+                            <span>Черный</span>
+                        </div>
+                        <div>
+                            <input type="radio" name="base" onchange="baseChange('1_4_2');" value="1_4_2">
+                            <span>Серый</span>
+                        </div>
+                        <div>
+                            <input type="radio" name="base" onchange="baseChange('1_4_3');" value="1_4_3">
+                            <span>Зеленый</span>
+                        </div>
+                        <div>
+                            <input type="radio" name="base" onchange="baseChange('1_4_4');" value="1_4_4">
+                            <span>Салатовый</span>
+                        </div>
+                        <div>
+                            <input type="radio" name="base" onchange="baseChange('1_4_5');" value="1_4_5">
+                            <span>Коричневый</span>
+                        </div>
+                        <div>
+                            <input type="radio" name="base" onchange="baseChange('1_4_6');" value="1_4_6">
+                            <span>Коричнево-зеленый</span>
+                        </div>
+                    </details>
+                    <details>
+                    <summary>Пятнистый</summary>
+                        <div>
+                            <input type="radio" name="base" onchange="baseChange('1_5_1');" value="1_5_1">
+                            <span>Черный</span>
+                        </div>
+                        <div>
+                            <input type="radio" name="base" onchange="baseChange('1_5_2');" value="1_5_2">
+                            <span>Серый</span>
+                        </div>
+                        <div>
+                            <input type="radio" name="base" onchange="baseChange('1_5_3');" value="1_5_3">
+                            <span>Зеленый</span>
+                        </div>
+                        <div>
+                            <input type="radio" name="base" onchange="baseChange('1_5_4');" value="1_5_4">
+                            <span>Салатовый</span>
+                        </div>
+                        <div>
+                            <input type="radio" name="base" onchange="baseChange('1_5_5');" value="1_5_5">
+                            <span>Коричневый</span>
+                        </div>
+                        <div>
+                            <input type="radio" name="base" onchange="baseChange('1_5_6');" value="1_5_6">
+                            <span>Коричнево-зеленый</span>
+                        </div>
+                    </details>
+          </details>
+    </div>
+    <div class="variant">
+        <details open>
+            <summary>Глаза</summary>
+            <div class="eyes">
+                <label class="eyes-min">
+                    <input type="radio" name="eye" onchange="eyeChange('1');" id="inyeye-1" value="1" checked>
+                    <span id="eye-1"><img src="../static/pictures/eye/1-min.png" alt="eye-min" height="75px"></span>
+                </label>
+                <label class="eyes-min">
+                    <input type="radio" name="eye" onchange="eyeChange('2');" id="inyeye-2" value="2">
+                    <span id="eye-2"><img src="../static/pictures/eye/2-min.png" alt="eye-min" height="75px"></span>
+                </label>
+                <label class="eyes-min">
+                    <input type="radio" name="eye" onchange="eyeChange('3');" id="inyeye-3" value="3">
+                    <span id="eye-3"><img src="../static/pictures/eye/3-min.png" alt="eye-min" height="75px"></span>
+                </label>
+                <label class="eyes-min">
+                    <input type="radio" name="eye" onchange="eyeChange('4');" id="inyeye-4" value="4">
+                    <span id="eye-4"><img src="../static/pictures/eye/4-min.png" alt="eye-min" height="75px"></span>
+                </label>
+                <label class="eyes-min">
+                    <input type="radio" name="eye" onchange="eyeChange('5');" id="inyeye-5" value="5">
+                    <span id="eye-5"><img src="../static/pictures/eye/5-min.png" alt="eye-min" height="75px"></span>
+                </label>
+                <label class="eyes-min">
+                    <input type="radio" name="eye" onchange="eyeChange('6');" id="inyeye-6" value="6">
+                    <span id="eye-6"><img src="../static/pictures/eye/6-min.png" alt="eye-min" height="75px"></span>
+                </label>
+                <label class="eyes-min">
+                    <input type="radio" name="eye" onchange="eyeChange('7');" id="inyeye-7" value="7">
+                    <span id="eye-7"><img src="../static/pictures/eye/7-min.png" alt="eye-min" height="75px"></span>
+                </label>
+                <label class="eyes-min">
+                    <input type="radio" name="eye" onchange="eyeChange('8');" id="inyeye-8" value="8">
+                    <span id="eye-8"><img src="../static/pictures/eye/8-min.png" alt="eye-min" height="75px"></span>
+                </label>
+                <label class="eyes-min">
+                    <input type="radio" name="eye" onchange="eyeChange('9');" id="inyeye-9" value="9">
+                    <span id="eye-9"><img src="../static/pictures/eye/9-min.png" alt="eye-min" height="75px"></span>
+                </label>
+                <label class="eyes-min">
+                    <input type="radio" name="eye" onchange="eyeChange('10');" id="inyeye-10" value="10">
+                    <span id="eye-10"><img src="../static/pictures/eye/10-min.png" alt="eye-min" height="75px"></span>
+                </label>
+                <label class="eyes-min">
+                    <input type="radio" name="eye" onchange="eyeChange('11');" id="inyeye-11" value="11">
+                    <span id="eye-11"><img src="../static/pictures/eye/11-min.png" alt="eye-min" height="75px"></span>
+                </label>
+                <label class="eyes-min">
+                    <input type="radio" name="eye" onchange="eyeChange('12');" id="inyeye-12" value="12">
+                    <span id="eye-12"><img src="../static/pictures/eye/12-min.png" alt="eye-min" height="75px"></span>
+                </label>
+                <label class="eyes-min" style="display: none">
+                    <input type="radio" name="eye" onchange="eyeChange('alb');" id="inyeye-alb" value="alb">
+                    <span id="eye-13"><img src="../static/pictures/eye/12-min.png" alt="eye-min" height="75px"></span>
+                </label>
+            </div>
+          </details>
+    </div>
+</div>
+<div id="dragon">
+    <div id="pic">
+        <img src="../static/pictures/base/1_2_1.png" alt="Окрас" height="758px" width="623px" id="drbase">
+        <img src="../static/pictures/eye/1.png" alt="Глаз" height="758px" width="623px" id="dreye" class="dre">
+    </div>
+    <div class="name">
+        <input type="text" name="d_name" class="d_name" placeholder="Назовите нового дракона!">
+    </div>
+    <div class="name">
+        <button class="but">Создать</button>
+    </div>
+</form>
+</div>
