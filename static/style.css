@@ -47,10 +47,10 @@ input[type=radio], input[type=checkbox], details{
     cursor: pointer;
     background-color: rgba(0, 0, 0, 0);
     border: 0;
+    transition: color 0.2s 0s;
 }
 .navin:hover{
     color: rgb(117, 149, 130);
-    transition-duration: 0.2s;
 }
 .st{
     display: none;
@@ -82,10 +82,10 @@ input[type=radio], input[type=checkbox], details{
     cursor: pointer;
     background-color: rgba(0, 0, 0, 0);
     border: 0;
+    transition: color 0.15s 0s;
 }
 .minnavin:hover{
     color: rgb(95, 112, 127);
-    transition-duration: 0.15s;
 }
 #inf, #imp{
     margin: 0 10%;
@@ -100,8 +100,8 @@ input[type=radio], input[type=checkbox], details{
     justify-content: center;
 }
 .imgmain{
-    border: 5px solid white;
-    border-radius: 10%;
+    width: 500px;
+    align-self: center;
 }
 .under{
     margin-top: 0.5%;
@@ -109,11 +109,20 @@ input[type=radio], input[type=checkbox], details{
     font-size: 15px;
     color: rgb(81 92 112);
 }
-#reg, .reg{
+#regforms, .reg{
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
+}
+#reg{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.regimg{
+    width: 350px;
 }
 .revh{
     width: 300px;
@@ -190,10 +199,10 @@ h3{
     background-color: white;
     cursor: pointer;
     margin: auto;
+    transition: background-color 0.2s 0s;
 }
 .but:hover{
     background-color: #cde4e0;
-    transition-duration: 0.2s;
 }
 .trashbut{
     align-self: end;
@@ -294,10 +303,10 @@ h3{
     border: 3px solid #5a8986;
     border-radius: 35%;
     background-color: #f9f9f7;
+    transition: background-color 0.5s 0;
 }
 .eyes-min:hover{
     background-color: #c7e6e4;
-    transition-duration: 0.5s;
 }
 .eyes-min > input[type="radio"]{
     display: none;

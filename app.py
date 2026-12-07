@@ -211,9 +211,6 @@ def delete():
                 page_vars.clear()
     else:
         page_vars.clear()
-    
-    #db.session.query(User).delete()
-    #db.session.commit()
     return redirect(url_for('index'))
 
 
