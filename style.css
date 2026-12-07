@@ -1,0 +1,194 @@
+*{
+    font-family: 'Ubuntu Condensed', sans-serif;
+}
+body{
+    margin: 0;
+}
+a{
+    text-decoration: none;
+}
+#first{
+    width: 1033px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.nav{
+    height: 71px;
+    background-color: rgb(174, 185, 161);
+    top: 0;
+    display: flex;
+    align-items: center;
+    justify-content:space-evenly;
+    overflow: hidden;
+}
+.navin{
+    color: beige;
+    font-size: 35px;
+    font-weight: 600;
+    font-family: 'Ubuntu', sans-serif;
+    font-family: 'Ubuntu Condensed', sans-serif;
+    cursor: pointer;
+    background-color: rgba(0, 0, 0, 0);
+    border: 0;
+}
+.navin:hover{
+    color: rgb(219, 219, 198);
+    transition-duration: 0.15s;
+}
+.st{
+    display: none;
+}
+.minst{
+    display: none;
+}
+#main{
+    width: 1033px;
+    background-color: rgb(216, 228, 212);
+    font-size: 20px;
+    color: rgb(89, 109, 79);
+}
+.minnav{
+    height: 40px;
+    background-color: rgb(198, 211, 186);
+    top: 0;
+    display: flex;
+    align-items: center;
+    justify-content:space-evenly;
+    overflow: hidden;
+}
+.minnavin{
+    color: rgb(252, 252, 229);
+    font-size: 27px;
+    font-weight: 600;
+    font-family: 'Ubuntu', sans-serif;
+    font-family: 'Ubuntu Condensed', sans-serif;
+    cursor: pointer;
+    background-color: rgba(0, 0, 0, 0);
+    border: 0;
+}
+.minnavin:hover{
+    color: rgb(235, 235, 210);
+    transition-duration: 0.15s;
+}
+h1{
+    color: rgb(67, 85, 59);
+}
+#inf{
+    margin: 0 10%;
+}
+.main-box{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+}
+.imgmain{
+    border: 5px solid white;
+    border-radius: 10%;
+}
+.under{
+    margin-top: 0.5%;
+    margin-bottom: 0;
+    font-size: 15px;
+    color: rgba(89, 109, 79, 0.705);
+}
+#reg{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.revh{
+    width: 300px;
+    height: 150px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+.revh > h1{
+    margin: 0;
+}
+.recl{
+    width: 200px;
+    height: 30px;
+    font-size: 25px;
+    text-align: center;
+    margin: 2%;
+    border: 2px solid rgb(89, 109, 79);
+}
+.rec{
+    font-size: 20px;
+    border: 2px solid;
+    color: rgb(89, 109, 79);
+}
+#create{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: nowrap;
+}
+.choose{
+    background-color: rgb(220, 230, 194);
+    height: 889px;
+    width: 410px;
+    overflow-y: auto;
+}
+.choose::-webkit-scrollbar {
+    width: 0;
+  }
+.variant{
+    margin: 5%;
+    font-size: 25px;
+    color: rgb(110, 122, 95);
+}
+#dragon{
+    height: 889px;
+}
+#pic{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-bottom: 25px;
+    padding-top: 25px;
+    background-color: blanchedalmond;
+}
+.eyes{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+.eyes-min{
+    width: 80px;
+    height: 80px;
+    margin-right: 10px;
+    margin-top: 10px;
+    border: 3px solid rgb(110, 122, 95);
+    border-radius: 35%;
+}
+.eyes-min > input[type="radio"]{
+    display: none;
+}
+[id^=eye-]{
+    width: 75px;
+    height: 75px;
+    cursor: pointer;
+}
+[id^=eye-]:checked{
+    border: 5px solid black;
+}
+.dr{
+    position: absolute;
+}
+.name{
+    display: flex;
+    justify-content: center;
+}
+.d_name{
+    height: 49px;
+    width: 489px;
+    font-size: 30px;
+    text-align: center;
+}
