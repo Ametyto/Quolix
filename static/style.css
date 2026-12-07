@@ -7,10 +7,16 @@ body{
 a{
     text-decoration: none;
 }
+input[type=radio], input[type=checkbox], details{
+    cursor: pointer;
+}
 #first{
     width: 1033px;
     margin-left: auto;
     margin-right: auto;
+}
+{
+    background-color: red;
 }
 .nav{
     height: 71px;
@@ -73,7 +79,7 @@ a{
 h1{
     color: rgb(67, 85, 59);
 }
-#inf{
+#inf, #imp{
     margin: 0 10%;
 }
 .main-box{
@@ -92,7 +98,7 @@ h1{
     font-size: 15px;
     color: rgba(89, 109, 79, 0.705);
 }
-#reg{
+#reg, .reg{
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -100,15 +106,12 @@ h1{
 }
 .revh{
     width: 300px;
-    height: 150px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    margin-bottom: 20px;
+    height: 200px;
+    margin: 20px 0;
 }
 .revh > h1{
     margin: 0;
+    text-align: center;
 }
 .recl{
     width: 200px;
@@ -119,9 +122,76 @@ h1{
     border: 2px solid rgb(89, 109, 79);
 }
 .rec{
+    width: 100px;
     font-size: 20px;
     border: 2px solid;
+    margin: 2%;
     color: rgb(89, 109, 79);
+    cursor: pointer
+}
+#account{
+    background-color: rgb(216, 228, 212);
+    padding: 5%;
+}
+.accup{
+    color: rgb(89, 109, 79);
+    font-size: 20px;
+    display: flex;
+    justify-content: space-around;
+    padding-bottom: 5%;
+    border-bottom: 2px solid rgb(89, 109, 79);
+}
+.accup > div > input{
+    font-size: 17px;
+    color: rgb(89, 109, 79);
+    border: 2px solid;
+}
+.accup > div > input[type=submit]{
+    cursor: pointer;
+}
+h3{
+    font-size: 30px;
+    margin-bottom: 5%;
+}
+.usinfo > h2{
+    font-size: 50px;
+    margin-bottom: 0;
+}
+.accdown{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+.but{
+    font-size: 15px;
+    color: rgb(89, 109, 79);
+    border: 2px solid;
+    background-color: rgb(249, 255, 242);
+    cursor: pointer;
+}
+.slot{
+    margin: 5% 1%;
+    width: 270px;
+    height: 420px;
+    border: 2px solid rgb(89, 109, 79);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    background: linear-gradient(to top, transparent, rgba(158, 180, 151, 0.384));
+    background-color: rgb(238, 250, 233);
+}
+.slotd{
+    display: flex;
+    font-size: 25px;
+    align-items: center;
+    justify-content: center;
+    color: rgb(89, 109, 79);
+    border-top: 2px solid;
+    background: linear-gradient(to top, transparent, rgba(244, 255, 241, 0.24));
+}
+.slotd > p{
+    margin: 10px 0;
+    padding-right: 5px;
 }
 #create{
     display: flex;
@@ -130,7 +200,7 @@ h1{
     flex-wrap: nowrap;
 }
 .choose{
-    background-color: rgb(220, 230, 194);
+    background-color: rgb(235, 235, 210);
     height: 889px;
     width: 410px;
     overflow-y: auto;

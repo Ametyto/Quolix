@@ -8,7 +8,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Ubuntu+Condensed&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Ubuntu+Condensed&family=Ubuntu:wght@500;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="../static/style.css">
 </head>
 <body>
 <div id="first">
@@ -17,7 +17,6 @@
             <button class="navin" onclick="pageChange(event, 'st-main'); scrollOn()" id="navmain">Главная</button>
             <button class="navin" onclick="pageChange(event, 'st-account'); scrollOn()">Аккаунт</button>
             <button class="navin" onclick="pageChange(event, 'st-create'); scrollOff()">Создать персонажа!</button>
-            <button class="navin" onclick="pageChange(event, 'st-search'); scrollOn()">Поиск</button>
         </div>
     </div>
 
@@ -32,7 +31,22 @@
             </div>
             <div id="st-imp" class="minst">
                 <div id="imp">
-                    <h1>Imp</h1>
+                    <h1>Добро пожаловать!</h1>
+                    <p>Эта страница создана с целью упростить создание собственного персонажа-кволикса, а также сделать это более интерактивным, интересным. </p>
+                    <p>Вы можете ознакомиться с информацией об этом виде драконов в разделе "Кто такие кволиксы?"</p>
+                    <h3>Правила использования вида и создания персонажа:</h3>
+                    <ul>
+                        <li>Имя дракона может быть любым, в этом вас не ограничивают! (искл. 1 пункт правил сайта)</li>
+                        <li>Окрас должен быть похожим на описание внешности выбранного подвида кволикса.</li>
+                        <li>Вы можете создать собственный подвид кволикса, придумав ему что угодно! Через автора возможно разместить его на этом сайте, но изображения и текст нужно подготовить самостоятельно.</li>
+                        <li>Разрешено делать адопты.</li>
+                        <li>Запрещено присваивать авторство над видом в целом (авторство над вашим драконом или подвидом остается на месте).</li>
+                    </ul>
+                    <h3>Правила сайта:</h3>
+                    <ul>
+                        <li>Запрещен 18+ контент, размещенный где и как угодно в пределах сайта.</li>
+                        <li>Если вы загружаете собственное изображение для персонажа, убедитесь, что его внешность соответствует правилам создания персонажа. Неподходящие изображения будут удаляться.</li>
+                    </ul>
                 </div>
             </div>
             <div id="st-inf" class="minst">
@@ -40,7 +54,7 @@
                     <br>
                     <div>
                         <div class="main-box">
-                            <img src="pictures/first.png" class="imgmain">
+                            <img src="../static/pictures/first.png" class="imgmain">
                             <p class="under">Кволикс - это дракончик скромных размеров, обитающий в самых разных местах. Известны 3 подвида Кволиксов: Лесной, Тропический, Морской.</p>
                         </div>
                         <p style="margin-top: 2%;">Бóльшая часть Кволиксов ведёт стайный образ жизни (искл. Лесной Кволикс в Тайге). Размер дракона сравним с маленькой собакой, (Чихуахуа, например, только пониже). Он не обладает ядом, огненным дыханием и подобным. Ящерка с крыльями, вот и весь Кволикс.</p>
@@ -86,7 +100,7 @@
                 <div id="reg">
                     <div class="revh">
                         <h1>Регистрация</h1>
-                        <label>
+                        <label class="reg">
                             <input type="text" placeholder="Логин" class="recl">
                             <input type="text" placeholder="Пароль" class="recl">
                             <input type="submit" class="rec">
@@ -95,12 +109,10 @@
                     
                     <div class="revh">
                         <h1>Вход</h1>
-                        <label>
+                        <label class="reg">
                             <input type="text" placeholder="Логин" class="recl">
-                        </label>
-                    
-                        <label>
                             <input type="text" placeholder="Пароль" class="recl">
+                            <input type="submit" class="rec">
                         </label>
                     </div>
                 </div>
@@ -110,7 +122,50 @@
 
     <div class="st" id="st-account">
         <div id="account">
-            <h1>Account</h1>
+            <div class="accup">
+                <div>
+                    <img src="" alt="" height="200px" width="200px">
+                </div>
+                <div class="usinfo">
+                    <h2>Nickname</h2>
+                    <p>description</p>
+                </div>
+                <div>
+                    <h3>Поиск</h3>
+                    <input type="text" placeholder="Имя">
+                    <input type="submit">
+                </div>
+            </div>
+            <div class="accdown">
+                <div class="slot">
+                    <img src="../static/pictures/base/2_1.png" alt="" height="350px">
+                    <div class="slotd">
+                        <p>Name</p>
+                        <button class="but">Ed</button>
+                    </div>
+                </div>
+                <div class="slot">
+                    <img src="../static/pictures/base/2_1.png" alt="" height="350px">
+                    <div class="slotd">
+                        <p>Name</p>
+                        <button class="but">Ed</button>
+                    </div>
+                </div>
+                <div class="slot">
+                    <img src="../static/pictures/base/2_1.png" alt="" height="350px">
+                    <div class="slotd">
+                        <p>Name</p>
+                        <button class="but">Ed</button>
+                    </div>
+                </div>
+                <div class="slot">
+                    <img src="../static/pictures/base/2_1.png" alt="" height="350px">
+                    <div class="slotd">
+                        <p>Name</p>
+                        <button class="but">Ed</button>
+                    </div>
+                </div>
+            </div>
         </div>
     </div>
 
@@ -261,51 +316,51 @@
                         <div class="eyes">
                             <label class="eyes-min">
                                 <input type="radio" name="eye" onchange="eyeChange('1');" checked>
-                                <span id="eye-1"><img src="pictures/eye/1-min.png" alt="eye-min" height="75px"></span>
+                                <span id="eye-1"><img src="../static/pictures/eye/1-min.png" alt="eye-min" height="75px"></span>
                             </label>
                             <label class="eyes-min">
                                 <input type="radio" name="eye" onchange="eyeChange('2');">
-                                <span id="eye-2"><img src="pictures/eye/2-min.png" alt="eye-min" height="75px"></span>
+                                <span id="eye-2"><img src="../static/pictures/eye/2-min.png" alt="eye-min" height="75px"></span>
                             </label>
                             <label class="eyes-min">
                                 <input type="radio" name="eye" onchange="eyeChange('3');">
-                                <span id="eye-3"><img src="pictures/eye/3-min.png" alt="eye-min" height="75px"></span>
+                                <span id="eye-3"><img src="../static/pictures/eye/3-min.png" alt="eye-min" height="75px"></span>
                             </label>
                             <label class="eyes-min">
                                 <input type="radio" name="eye" onchange="eyeChange('4');">
-                                <span id="eye-4"><img src="pictures/eye/4-min.png" alt="eye-min" height="75px"></span>
+                                <span id="eye-4"><img src="../static/pictures/eye/4-min.png" alt="eye-min" height="75px"></span>
                             </label>
                             <label class="eyes-min">
                                 <input type="radio" name="eye" onchange="eyeChange('5');">
-                                <span id="eye-5"><img src="pictures/eye/5-min.png" alt="eye-min" height="75px"></span>
+                                <span id="eye-5"><img src="../static/pictures/eye/5-min.png" alt="eye-min" height="75px"></span>
                             </label>
                             <label class="eyes-min">
                                 <input type="radio" name="eye" onchange="eyeChange('6');">
-                                <span id="eye-6"><img src="pictures/eye/6-min.png" alt="eye-min" height="75px"></span>
+                                <span id="eye-6"><img src="../static/pictures/eye/6-min.png" alt="eye-min" height="75px"></span>
                             </label>
                             <label class="eyes-min">
                                 <input type="radio" name="eye" onchange="eyeChange('7');">
-                                <span id="eye-7"><img src="pictures/eye/7-min.png" alt="eye-min" height="75px"></span>
+                                <span id="eye-7"><img src="../static/pictures/eye/7-min.png" alt="eye-min" height="75px"></span>
                             </label>
                             <label class="eyes-min">
                                 <input type="radio" name="eye" onchange="eyeChange('8');">
-                                <span id="eye-8"><img src="pictures/eye/8-min.png" alt="eye-min" height="75px"></span>
+                                <span id="eye-8"><img src="../static/pictures/eye/8-min.png" alt="eye-min" height="75px"></span>
                             </label>
                             <label class="eyes-min">
                                 <input type="radio" name="eye" onchange="eyeChange('9');">
-                                <span id="eye-9"><img src="pictures/eye/9-min.png" alt="eye-min" height="75px"></span>
+                                <span id="eye-9"><img src="../static/pictures/eye/9-min.png" alt="eye-min" height="75px"></span>
                             </label>
                             <label class="eyes-min">
                                 <input type="radio" name="eye" onchange="eyeChange('10');">
-                                <span id="eye-10"><img src="pictures/eye/10-min.png" alt="eye-min" height="75px"></span>
+                                <span id="eye-10"><img src="../static/pictures/eye/10-min.png" alt="eye-min" height="75px"></span>
                             </label>
                             <label class="eyes-min">
                                 <input type="radio" name="eye" onchange="eyeChange('11');">
-                                <span id="eye-11"><img src="pictures/eye/11-min.png" alt="eye-min" height="75px"></span>
+                                <span id="eye-11"><img src="../static/pictures/eye/11-min.png" alt="eye-min" height="75px"></span>
                             </label>
                             <label class="eyes-min">
                                 <input type="radio" name="eye" onchange="eyeChange('12');">
-                                <span id="eye-12"><img src="pictures/eye/12-min.png" alt="eye-min" height="75px"></span>
+                                <span id="eye-12"><img src="../static/pictures/eye/12-min.png" alt="eye-min" height="75px"></span>
                             </label>
                         </div>
                       </details>
@@ -313,8 +368,8 @@
             </div>
             <div id="dragon">
                 <div id="pic">
-                    <img src="pictures/base/1_2_1.png" alt="Окрас" height="758px" width="623px" id="drbase">
-                    <img src="pictures/eye/1.png" alt="Глаз" height="758px" width="623px" id="dreye" class="dr">
+                    <img src="../static/pictures/base/1_2_1.png" alt="Окрас" height="758px" width="623px" id="drbase">
+                    <img src="../static/pictures/eye/1.png" alt="Глаз" height="758px" width="623px" id="dreye" class="dr">
                 </div>
                 <div class="name">
                     <input type="text" class="d_name" placeholder="Назовите нового дракона!">
@@ -329,8 +384,8 @@
     </div>
 
 <div id="back">
-    <script src="main.js"></script>
-    <script src="create.js"></script>
+    <script src="../static/main.js"></script>
+    <script src="../static/create.js"></script>
 </div>
 </body>
 </html>
